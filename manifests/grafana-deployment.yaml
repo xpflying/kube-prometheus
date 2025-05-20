@@ -18,7 +18,7 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/grafana-config: b87852fd4e5cc37e5500ab8da3a7c679
+        checksum/grafana-config: 706e8bdf8ce607be332b124404641c45
         checksum/grafana-dashboardproviders: dc34404855692e073ced02dbf5e11dbe
         checksum/grafana-datasources: b3b99b0b24338f349eb684a19fd169b5
       labels:
